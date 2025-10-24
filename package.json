@@ -1,0 +1,23 @@
+{
+  "name": "eventbooker",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["server", "shared", "client"],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --workspace server run dev",
+    "dev:client": "npm --workspace client run dev",
+    "build": "npm -w shared run build && npm -w server run build && npm -w client run build",
+    "typecheck": "npm -w shared run typecheck && npm -w server run typecheck && npm -w client run typecheck",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3",
+    "tsx": "^4.19.2"
+  }
+}

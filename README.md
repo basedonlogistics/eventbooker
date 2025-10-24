@@ -37,7 +37,7 @@ API (basic)
 - GET /api/bookings/:id — get a single booking
 - POST /api/bookings — create a booking
 - PATCH /api/bookings/:id — update a booking
-- DELETE /api/bookings/:id — delete booking
+- DELETE /api/bookings — delete booking
 
 Schemas and validation are in `shared/schemas.ts`. The backend uses these schemas to validate incoming requests.
 
